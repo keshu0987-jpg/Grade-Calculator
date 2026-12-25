@@ -1,5 +1,14 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Grade Calculator Terminal</title><style>
+<html lang="en"><head>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-1FF95563L5"></script>
+
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-1FF95563L5');
+</script>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Grade Calculator Terminal</title><style>
 body{background:#101216;color:#e8f3eb;font:16px/1.6 Consolas,monospace;margin:0;padding:18px}main{max-width:760px;margin:auto}#screen{white-space:pre-wrap;overflow-wrap:anywhere;min-height:240px}form{display:flex;gap:8px;margin-top:8px}input{flex:1;min-width:0;background:#171e1b;color:#a7ffbf;border:1px solid #5b8065;border-radius:4px;padding:12px;font:inherit}button{background:#2b6440;color:white;border:0;border-radius:4px;padding:10px 14px;font:inherit}button:focus,input:focus{outline:2px solid #a7ffbf} .muted{color:#9aa8a0}</style></head><body><main><div id="screen" role="log" aria-live="polite"></div><form id="form"><input id="answer" aria-label="Your answer" autocomplete="off" autofocus required><button>Enter</button></form><p class="muted">
 Integer-only calculator. Enter Numbers.</p></main><script>
 (()=>{'use strict';const screen=document.getElementById('screen'),form=document.getElementById('form'),answer=document.getElementById('answer');const subjects=['English','Hindi','Maths','Science','SST'];let stage=0,marks=[],max=80;
